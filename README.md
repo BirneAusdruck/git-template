@@ -355,5 +355,3 @@ refactor: Datenbankabfragen in eigene Klasse ausgelagert
 ```
 
 ---
-
-*Letzte Aktualisierung: 2026 · Lizenz: frei verwendbar*
