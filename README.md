@@ -143,6 +143,13 @@ git branch -D feature/mein-feature
 ## Remote-Repositories
 
 ```bash
+# Lokales Repo zum ersten Mal auf GitHub veröffentlichen
+git init
+git add .
+git commit -m "Initial commit"
+git remote add origin https://github.com/user/repo.git
+git push -u origin main
+
 # Verbundene Remote-Repos anzeigen
 git remote -v
 
